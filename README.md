@@ -1,4 +1,4 @@
-#Início rápido do Docker Compose
+# Início rápido do Docker Compose
 
 Este tutorial tem como objetivo apresentar os conceitos fundamentais do Docker Compose, guiando você pelo desenvolvimento de uma aplicação web básica em Python.
 
